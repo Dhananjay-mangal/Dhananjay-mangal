@@ -3,20 +3,19 @@
 </h1>
 
 <h3 align="center">
-  CSE Undergrad at IIIT Kota || Full-Stack &amp; Scalable Backend Systems || MERN, Docker &amp; Cloud
+  Full-Stack, Backend &amp; GenAI || CSE Undergrad at IIIT Kota
 </h3>
 
 ---
 
-<img align="right" alt="Developer Coding" width="360" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" />
+<img align="right" alt="Developer Coding" width="360" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" />
 
-- 🎓 Computer Science undergraduate at **IIIT Kota** *(B.Tech CSE, GPA: 8.89 / 10)* with a strong foundation in **Data Structures &amp; Algorithms**
-- 🛠️ Experienced in building production-ready web apps with **React.js, Node.js, Express.js, MongoDB, Docker &amp; NGINX** — from JWT auth &amp; REST APIs to containerized services and cloud deployment
-- 🌱 Currently exploring **scalable backend architectures, containerized services &amp; cloud deployment**
-- 🤝 Open to **Software Engineering Internships**, **Full-Stack / Backend roles**, and **Open-Source collaborations**
+- 🎓 Computer Science undergraduate at **IIIT Kota**, passionate about full-stack development and scalable backend systems
+- 🌱 I'm currently learning and building with **GenAI, RAG pipelines, and distributed systems**
+- 🤝 I'm looking for help/collaboration on **Backend, GenAI &amp; Web development**
 - 👨‍💻 All of my projects are available at **[my portfolio](https://dhananjay-mangal-portfolio.vercel.app/)**
-- 💬 Ask me about **DSA, MERN Stack, REST API Design, Docker &amp; Linux**
-- 🏆 **500+ DSA problems solved** across CP platforms — **CodeChef 2★ (Peak: 1510)** · **[Codolio](https://codolio.com/profile/Djay)**
+- 💬 Ask me about **Full-Stack Development, GenAI, MERN, DSA &amp; Docker**
+- 🏆 **600+ problems solved** — **CodeChef 2★ (Peak: 1510)** · **[Codolio](https://codolio.com/profile/Djay)**
 - 📫 How to reach me: **[dhananjaymangalkrl@gmail.com](mailto:dhananjaymangalkrl@gmail.com)**
 
 <br clear="right" />
@@ -25,12 +24,6 @@
 <p align="left">
   <a href="https://www.linkedin.com/in/dhananjay-mangal-857a75325/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://dhananjay-mangal-portfolio.vercel.app/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://codolio.com/profile/Djay" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Codolio-FF6B00?style=for-the-badge" alt="Codolio" />
   </a>
   <a href="https://github.com/Dhananjay-mangal" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -43,7 +36,7 @@
 ### Languages and Tools:
 <p align="left">
   <a href="https://skillicons.dev" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css,react,tailwind,nodejs,express,mongodb,mysql,postgres,git,github,docker,postman,vscode,linux,nginx,gcp&perline=11" alt="Languages and Tools" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css,react,tailwind,nodejs,express,mongodb,mysql,postgres,git,github,docker,postman,vscode,linux,nginx&perline=11" alt="Languages and Tools" />
   </a>
 </p>
 
@@ -51,6 +44,15 @@
 
 ### 🎖️ Leadership &amp; Achievements
 - **OpenAI x Enigma Hackathon:** Secured a **Top Finalist** position among **1,000+ participants** at the 24-hour national hackathon (RIET, Jaipur).
-- **CodeChef 2★ (Peak Rating: 1510):** Solved **500+ Data Structures &amp; Algorithms** problems across competitive programming platforms — track on **[Codolio](https://codolio.com/profile/Djay)**.
+- **CodeChef 2★ (Peak Rating: 1510):** Solved **600+ Data Structures &amp; Algorithms** problems across competitive programming platforms.
 - **Core Member, CodeBase Club (IIIT Kota):** Led technical events and outreach, driving club growth and engagement.
 - **Event Organizer, Hack the Chain 4.0 (IIIT Kota):** Managed logistics and participants for IIIT Kota's flagship hackathon.
+
+---
+
+### 📊 Codolio Stats
+<div align="center">
+  <a href="https://codolio.com/profile/Djay" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Codolio%20Profile-600%2B%20DSA%20Problems%20%7C%20CodeChef%202%E2%98%85%20(1510)-FF6B00?style=for-the-badge" alt="Dhananjay Mangal's Codolio Profile" />
+  </a>
+</div>
