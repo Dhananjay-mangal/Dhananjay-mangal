@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Dhananjay Mangal</h1>
-<h3 align="center">Full-Stack, Backend &amp; GenAI || IIIT Kota'28</h3>
+<h2 align="center">Full-Stack, Backend &amp; GenAI || IIIT Kota'28</h2>
 <img align="right" alt="Coding" width="300" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif">
 
 - 🎓 Computer Science undergraduate at **IIIT Kota**
@@ -49,9 +49,6 @@
 <h3 align="left">🎖️ Leadership &amp; Achievements</h3>
 
 - **OpenAI x Enigma Hackathon:** Secured a **Top Finalist** position among **1,000+ participants** at the 24-hour national hackathon (RIET, Jaipur).
-
 - **CodeChef 2★ (Peak Rating: 1510):** Solved **600+ Data Structures &amp; Algorithms** problems across competitive programming platforms.
-
 - **Core Member, CodeBase Club (IIIT Kota):** Led technical events and outreach, driving club growth and engagement.
-
 - **Event Organizer, Hack the Chain 4.0 (IIIT Kota):** Managed logistics and participants for IIIT Kota's flagship hackathon.
